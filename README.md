@@ -1,2 +1,0 @@
-# Immersive-Intelligenz-
-Project documentation 
